@@ -1,6 +1,6 @@
 module "VPC" {
   source = "teflon.jfrog.io/teflon__cloudops/VPC/local"
-  version = "v1.1.0"
+  version = "v1.1.1"
 
   private_cidr = var.private_cidr
   availability_zones = var.availability_zones
