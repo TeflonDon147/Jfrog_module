@@ -15,9 +15,9 @@ jobs:
 
     runs-on: ubuntu-latest
 
-    defaults:
-      run:
-        working-directory: ./VPC
+    #defaults:
+      #run:
+        #working-directory: ./VPC
 
     steps:
       - name: clone repo
