@@ -1,4 +1,4 @@
-name: Download
+name: Jfrog module Download
 
 on:
   push:
@@ -12,10 +12,13 @@ jobs:
     permissions:
       id-token: write
       contents: read
+
     runs-on: ubuntu-latest
+
     defaults:
       run:
         working-directory: ./VPC
+
       steps:
         - name: clone repo
           uses: actions/checkout@v4
