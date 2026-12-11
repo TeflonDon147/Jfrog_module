@@ -26,7 +26,7 @@ jobs:
       - uses: StudistCorporation/actions-Setup-terraform-credentials@v1.0.0
         with:
           token: ${{ secrets.JFROQ_ARTIFECTORY_ACCESS_TOKEN }}
-          hostname: ${{ secrets.JFROQ_URL }}
+          hostname: ${{ secrets.JFROG_URL }}
       - name: Install terraform
         uses: hashicorp/setup-terraform@v3
       - name: configure AWS credentials
