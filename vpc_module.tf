@@ -1,5 +1,5 @@
 module "vpc" {
-  source = ".jfrog.io/teflon__cloudops/VPC/local"
+  source = "teflon.jfrog.io/teflon__cloudops/VPC/local"
   version = "v1.0.0"
 
   private_cidr = var.private_cidr
